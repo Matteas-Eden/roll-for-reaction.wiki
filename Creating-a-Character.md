@@ -3,6 +3,13 @@ Before you can begin your quest in *Roll for Reaction*, you must decide on your 
 - Use a randomly generated character
 - Use a custom character
 
-## Using a Character Preset
-## Using a Randomly Generated Character
-## Using a Custom Character
+## What's in a character?
+There are several aspects of your character that you will need to keep in mind as a player. In particular, characters are defined by the following:
+- Class
+- Race
+- Ability Scores
+
+## Choosing your character
+### Using a Character Preset
+### Using a Randomly Generated Character
+### Using a Custom Character
