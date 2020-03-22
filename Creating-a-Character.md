@@ -1,6 +1,4 @@
-# Character Creation
-
-Before you can begin your quest in *Roll for Reaction*, you must decide on you character. Firstly, you will be presented with three options:
+Before you can begin your quest in *Roll for Reaction*, you must decide on your character. Upon starting a new game, you will be presented with three options:
 - Use a character preset
 - Use a randomly generated character
 - Use a custom character
