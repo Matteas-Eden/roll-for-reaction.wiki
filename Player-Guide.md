@@ -6,3 +6,4 @@
 - [[Ability Scores|Ability-Scores]]
 - [[Enemies|Enemies]]
 - [[Items|Items]]
+- [[Spells|Spells]]
