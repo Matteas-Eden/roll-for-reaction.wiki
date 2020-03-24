@@ -7,4 +7,5 @@ What you can find in this wiki:
 - This page with the super-duper triple-awesome really cool logo
 - Design Documents
 - Meeting Notes
+- Player Guide
 - Tutorial
