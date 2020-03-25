@@ -2,7 +2,9 @@ In *Roll for Reaction*, each and every entity in the world has certain stats ass
 
 Each ability score is a single number, typically between 1 and 30, which indicates a entity's prowess in that area. Based on this value, an ability bonus is calculated which is added to dice rolls the player makes when determining actions relevant to that stat.
 
-Ability score values are calculated based on internally calculated 4d6 dice rolls. For each ability score value, values for rolling 4d6 are generated. The lowest roll is dropped and the sum of the remaining 3 are used as the ability score.
+Ability score values are calculated using points-based allocation. Each score starts at a base value of 8, and the player may add additional points from a pool as they see fit. This pool will be a randomly generated number between 25-50, and a player can use as many or as few of those points as they wish. 
+
+<!-- Ability score values are calculated based on internally calculated 4d6 dice rolls. For each ability score value, values for rolling 4d6 are generated. The lowest roll is dropped and the sum of the remaining 3 are used as the ability score. -->
 
 The ability bonus for an ability score is calculated as follows: 
 
