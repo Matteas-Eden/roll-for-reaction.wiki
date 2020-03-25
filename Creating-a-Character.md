@@ -18,6 +18,12 @@ Before you can begin your quest in *Roll for Reaction*, you must decide on your 
 
 ### Using a Character Preset
 
+There are a few presets available for you to pick from in lieu of leaving everything to fate or creating your own character.
+
 ### Using a Randomly Generated Character
 
+Entrust your future to a random number generator, and let fate decide your character for you. 
+
 ### Using a Custom Character
+
+Create your own character, your way, from scratch. Decide their name, their class, their race and their ability score.
