@@ -5,12 +5,11 @@ Each ability score is a single number, typically between 1 and 30, which indicat
 Ability score values are calculated based on internally calculated 4d6 dice rolls. For each ability score value, values for rolling 4d6 are generated. The lowest roll is dropped and the sum of the remaining 3 are used as the ability score.
 
 The ability bonus for an ability score is calculated as follows: 
+
 `Ability Bonus = (Ability Score - 10) / 2`
 
 #### Constitution
 Measuring endurance, this is used in calculating a character's hit points (HP). In addition to the base HP of a character decided by a dice roll, additional HP equal to *Ability Bonus * Level* is given.
-
-In addition to that, the *Ability Bonus* is added to the dice roll made when performing death saving throws.
 
 #### Dexterity
 Measuring agility, this is used when determining who moves first in battle - their *reaction*. Which they roll for, naturally. The ability bonus is added to the dice roll when determining a character's reaction.
@@ -25,14 +24,20 @@ Measuring physcial power, the ability bonus contributes to the amount of items t
 This is also used for melee attack rolls.
 
 #### Wisdom
-Measuring perception and insight, this is used for identifying weaknesses in enemies. A character may receive advantage on rolls (attack or otherwise) they perform against enemies depending on the result of a Wisdom check.
+Measuring perception and insight, this is used when consuming potions. A character may achieve enhanced benefit from health or mana potions based on their *Wisdom Ability Bonus*.
 
-Wisdom checks are performed by rolling a d20 and adding the *Wisdom Ability Bonus*, then comparing this against the *Defence Class* (DC). If the sum of the roll and the bonus are higher than the DC, then the character in question gains advantage against that enemy.
+Total amount healed/restored: `base_amount + 2 ^ ability_bonus`
 
-*Note: Advantage refers to rolling twice and taking the higher roll*
+<!-- identifying weaknesses in enemies. A character may receive advantage on rolls (attack or otherwise) they perform against enemies depending on the result of a Wisdom check.
+
+Wisdom checks are performed by rolling a d20 and adding the *Wisdom Ability Bonus*, then comparing this against the *Defence Class* (DC). If the sum of the roll and the bonus are higher than the DC, then the character in question gains advantage against that enemy. 
+
+*Note: Advantage refers to rolling twice and taking the higher roll* -->
 
 #### Charisma
 Measuring force of personality, this is used for bartering with shop owners. Depending on the ability bonus, a character will receive higher or lower prices when shopping for negative and positive ability bonuses, respectively.
+
+Final price: `base_price / (1.0 - ability_bonus / 10)`
 
 #### Intelligence
 Measuring reasoning and memory, this is used to determine the *Mana Points* (MP) available to a character. A character's MP is their *Intelligence Ability Bonus* multiplied by 10, with negative bonuses meaning 0 MP.
