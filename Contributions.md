@@ -1,4 +1,3 @@
-# Contributions
 In the `README`, each contributor can be seen to have a variety of different contributions. 
 This document serves to outline what each contribution is, how it may be earned and how it 
 can then be recognised within the project.
