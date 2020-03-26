@@ -2,5 +2,6 @@ Throughout the world, there are several items the player may find or purchase fr
 
 #### Contents
 - [[Consumables|Consumables]]
+- [[Accessories|Accessories]]
 - [[Weapons|Weapons]]
 - [[Armour|Armour]]
