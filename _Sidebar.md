@@ -6,6 +6,8 @@
     - [[11th March|11-03-2020]]
     - [[18th March|18-03-2020]]
     - [[24th March|24-03-2020]]
+- [[Enemies|Enemies]]
+- [[Items|Items]]
 <!-- - [[Player Guide|Player-Guide]]
     - [[Classes|Classes]]
     - [[Races|Races]]
