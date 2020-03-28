@@ -8,7 +8,7 @@ Ability score values are calculated using points-based allocation. Each score st
 
 The ability bonus for an ability score is calculated as follows: 
 
-`Ability Bonus = (Ability Score - 10) / 2`
+`Ability Bonus = floor((Ability Score - 10) / 2)`
 
 #### Constitution
 Measuring endurance, this is used in calculating a character's hit points (HP). In addition to the base HP of a character decided by a dice roll, additional HP equal to *Ability Bonus * Level* is given.
