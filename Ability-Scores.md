@@ -16,7 +16,7 @@ Measuring endurance, this is used in calculating a character's hit points (HP). 
 #### Dexterity
 Measuring agility, this is used when determining who moves first in battle - their *reaction*. Which they roll for, naturally. The ability bonus is added to the dice roll when determining a character's reaction.
 
-In addition to that, the ability bonus is also added to a character's *Armour Class* (AC) on top of the number they receive from their equipped armour.
+<!-- In addition to that, the ability bonus is also added to a character's *Armour Class* (AC) on top of the number they receive from their equipped armour. -->
 
 This is also used for ranged attack rolls.
 
