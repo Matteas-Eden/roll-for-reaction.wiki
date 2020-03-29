@@ -8,6 +8,7 @@
     - [[24th March|24-03-2020]]
 - [[Enemies|Enemies]]
 - [[Items|Items]]
+- [[Shop|Shop]]
 <!-- - [[Player Guide|Player-Guide]]
     - [[Classes|Classes]]
     - [[Races|Races]]
