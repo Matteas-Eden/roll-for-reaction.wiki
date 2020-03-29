@@ -1,4 +1,4 @@
-On certain levels, the player may access a shop. Different items appear as purchasable in the shop based on the character's level.
+On certain maps, the player may access a shop. Different items appear as purchasable in the shop based on the character's level.
 
 ### Levels 1-9
 - Backpack upgrade
