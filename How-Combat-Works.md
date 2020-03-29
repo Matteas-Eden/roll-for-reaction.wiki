@@ -1,5 +1,8 @@
-## How it works
-In *Roll for Reaction*, combat is evaluated in turns akin to traditional turn-based RPGs, like *Final Fantasy* or *Chrono Trigger*.
+### Entering Combat
+
+When a player's character can see and be seen by an enemy within 10 tiles of them, they begin combat. In *Roll for Reaction*, combat is evaluated in turns akin to traditional turn-based RPGs, like *Final Fantasy* or *Chrono Trigger*. In order to determine who gets the first turn, each entity in combat (character and enemies alike) must 'roll for reaction'. This involves generating a random number between 1-20, then adding that entity's dexterity modifier to the roll.
+
+The turn order is then dictated by highest roll to lowest roll.
 
 ### Turn Actions
 On each turn, an entity has may choose to any number of the three options available to it: *Movement*, *Action* and *Bonus Action*.
