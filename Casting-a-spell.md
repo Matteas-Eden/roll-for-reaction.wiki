@@ -2,6 +2,8 @@
 
 In order to cast a spell, a character needs to have enough mana points (MP) to cast it. Every spell (except Cantrips) has a mana cost depending on its level.
 
+Every character has a fixed mana pool, which regenerates passively outside of combat. Mana Potions can also be used to replenish some or all of a character's mana pool. 
+
 ### Different types of casting
 
 Spells can be divided into 2 categories:
