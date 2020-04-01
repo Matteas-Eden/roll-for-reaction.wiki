@@ -6,6 +6,7 @@
     - [[11th March|11-03-2020]]
     - [[18th March|18-03-2020]]
     - [[24th March|24-03-2020]]
+    - [[1st April|01-04-2020]]
 - [[Enemies|Enemies]]
 - [[Items|Items]]
 - [[Shop|Shop]]
