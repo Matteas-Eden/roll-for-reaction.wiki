@@ -42,6 +42,6 @@ Measuring force of personality, this is used for bartering with shop owners. Dep
 Final price: `base_price * (1.0 - ability_bonus / 10)`
 
 #### Intelligence
-Measuring reasoning and memory, this is used to determine the *Mana Points* (MP) available to a character. A character's MP is their *Intelligence Ability Bonus* multiplied by 10, with negative bonuses meaning 0 MP.
+Measuring reasoning and memory, this is used to determine the *Mana Points* (MP) available to a character. A character's MP is their *Intelligence Ability Bonus* multiplied by 10, with negative bonuses equating to 0 MP.
 
 This is also used for spellcasting attack rolls.
