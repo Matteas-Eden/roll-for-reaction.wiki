@@ -28,7 +28,7 @@ This is also used for melee attack rolls.
 #### Wisdom
 Measuring perception and insight, this is used when consuming potions. A character may achieve enhanced benefit from health or mana potions based on their *Wisdom Ability Bonus*.
 
-Total amount healed/restored: `base_amount + 2 ^ ability_bonus`
+Total amount healed/restored: `base_amount + (ability_bonus > 0) ? 2 ^ ability_bonus:0`
 
 <!-- identifying weaknesses in enemies. A character may receive advantage on rolls (attack or otherwise) they perform against enemies depending on the result of a Wisdom check.
 
