@@ -1,6 +1,7 @@
 # Contents
 - [[Home|Home]]
-- [[Design|Design]]
+<!-- - [[Design|Design]] -->
+- [[Contributions|Contributions]]
 - [[Meetings|Meetings]]
     - [[4th March|04-03-2020]]
     - [[11th March|11-03-2020]]
