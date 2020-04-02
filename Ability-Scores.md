@@ -39,7 +39,7 @@ Wisdom checks are performed by rolling a d20 and adding the *Wisdom Ability Bonu
 #### Charisma
 Measuring force of personality, this is used for bartering with shop owners. Depending on the ability bonus, a character will receive higher or lower prices when shopping for negative and positive ability bonuses, respectively.
 
-Final price: `base_price / (1.0 - ability_bonus / 10)`
+Final price: `base_price * (1.0 - ability_bonus / 10)`
 
 #### Intelligence
 Measuring reasoning and memory, this is used to determine the *Mana Points* (MP) available to a character. A character's MP is their *Intelligence Ability Bonus* multiplied by 10, with negative bonuses meaning 0 MP.
