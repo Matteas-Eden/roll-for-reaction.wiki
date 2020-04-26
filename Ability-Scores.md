@@ -37,7 +37,7 @@ Buy Price: `base_price * (1.0 - ability_bonus / 10)`
 
 Sell Price: `base_price * (0.5 + ability_bonus / 10)`
 
-Note: Sell price cannot exceed buy price.
+Note: Sell price cannot exceed buy price. If sell price would go below 0, it becomes equal to 5% of `base_price`.
 
 #### Intelligence
 Measuring reasoning and memory, this is used to determine the *Mana Points* (MP) available to a character. A character's MP is their *Intelligence Ability Bonus* multiplied by 10, with negative bonuses equating to 0 MP.
