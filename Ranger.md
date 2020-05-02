@@ -3,12 +3,7 @@
 
 ## Starting Items
 - Longbow (1d6)
-- Dagger (1d4)
-- Leather Armour (AC 10)
-    - Helmet (AC 2)
-    - Gloves (AC 1)
-    - Chest (AC 6)
-    - Boots (AC 1)
+
 ## Special Abilities
 ### Level 1
 ### Level 5
