@@ -81,3 +81,24 @@
 ### Boots
 *Defence:* 10 <br />
 *Price:* 130 Gold <br />
+
+## Robes
+### Black Robes
+*Bonus Mana:* 1 <br />
+*Price:* 25 Gold <br />
+
+### Brown Robes
+*Bonus Mana:* 3 <br />
+*Price:* 35 Gold <br />
+
+### Red Robes
+*Bonus Mana:* 5 <br />
+*Price:* 45 Gold <br />
+
+### Teal Robes
+*Bonus Mana:* 7 <br />
+*Price:* 55 Gold <br />
+
+### Skull Robes
+*Bonus Mana:* 9 <br />
+*Price:* 65 Gold <br />
