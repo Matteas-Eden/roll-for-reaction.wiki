@@ -2,7 +2,7 @@ Throughout the adventure, a player can expect to face many enemies. There are se
 
 ## Rat
 *Health*: 6 <br />
-*Damage*: a <br />
+*Damage*: 1 <br />
 *Defence*: 0 <br />
 *Dice*: 1d4 <br />
 *EXP Given*: 8 <br />
