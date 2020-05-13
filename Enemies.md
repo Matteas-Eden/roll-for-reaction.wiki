@@ -81,4 +81,19 @@ Throughout the adventure, a player can expect to face many enemies. There are se
 *Health*: 100 <br />
 *Damage*: 22 <br />
 *Defence*: 12 <br />
+*Dice*: 2d20 <br />
 *EXP Given*: 1000 <br />
+
+## Cerberus
+*Health*: 100 <br />
+*Damage*: 22 <br />
+*Defence*: 12 <br />
+*Dice*: 2d20 <br />
+*EXP Given*: 1000 <br />
+
+## Ghost
+*Health*: 20 <br />
+*Damage*: 12 <br />
+*Defence*: 4 <br />
+*Dice*: 1d8 <br />
+*EXP Given*: 200 <br />
