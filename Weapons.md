@@ -1,3 +1,4 @@
+## Sword
 ### Rusty Sword
 *Damage:* 1d4 + 2 <br />
 *Range:* 1 <br />
@@ -20,6 +21,7 @@
 *Range:* 1 <br />
 *Bonus:* 2.0x damage against Lich <br />
 *Price:* 666 Gold <br />
+## Ranged 
 ### Slingshot
 *Damage:* 2d8 <br />
 *Range:* 3 <br />
@@ -36,6 +38,7 @@
 *Damage:* 4d8 + 4 <br />
 *Range:* 3 <br />
 *Price:* 666 Gold <br />
+## Staff
 ### Black Staff
 *Damage:* 1d4 <br />
 *Range:* 1 <br />
