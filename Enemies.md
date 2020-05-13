@@ -7,12 +7,19 @@ Throughout the adventure, a player can expect to face many enemies. There are se
 *Dice*: 1d4 <br />
 *EXP Given*: 8 <br />
 
-## Rat
-*Health*: 6 <br />
-*Damage*: a <br />
+## Bat
+*Health*: 10 <br />
+*Damage*: 3 <br />
 *Defence*: 0 <br />
 *Dice*: 1d4 <br />
-*EXP Given*: 8 <br />
+*EXP Given*: 16 <br />
+
+## Wolf
+*Health*: 10 <br />
+*Damage*: 4 <br />
+*Defence*: 1 <br />
+*Dice*: 1d4 + 1 <br />
+*EXP Given*: 22 <br />
 
 ## Goblin
 *Health*: 14 <br />
@@ -20,6 +27,13 @@ Throughout the adventure, a player can expect to face many enemies. There are se
 *Defence*: 3 <br />
 *Dice*: 1d6 <br />
 *EXP Given*: 25 <br />
+
+## Orc
+*Health*: 20 <br />
+*Damage*: 6 <br />
+*Defence*: 4 <br />
+*Dice*: 1d6 + 2 <br />
+*EXP Given*: 40 <br />
 
 ## Stone Golem
 *Health*: 30 <br />
@@ -32,8 +46,29 @@ Throughout the adventure, a player can expect to face many enemies. There are se
 *Health*: 40 <br />
 *Damage*: 6 <br />
 *Defence*: 2 <br />
-*Dice*: 2d4 + 2<br />
+*Dice*: 2d4 + 2 <br />
 *EXP Given*: 150 <br />
+
+## Black Orc
+*Health*: 55 <br />
+*Damage*: 10 <br />
+*Defence*: 5 <br />
+*Dice*: 2d6 <br />
+*EXP Given*: 280 <br />
+
+## Warlock
+*Health*: 30 <br />
+*Damage*: 14 <br />
+*Defence*: 2 <br />
+*Dice*: 3d4 <br />
+*EXP Given*: 320 <br />
+
+## Medusa
+*Health*: 40 <br />
+*Damage*: 10 <br />
+*Defence*: 5 <br />
+*Dice*: 2d4 + 4 <br />
+*EXP Given*: 25 <br />
 
 ## Dragon
 *Health*: 60 <br />
