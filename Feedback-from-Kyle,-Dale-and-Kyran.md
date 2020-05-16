@@ -26,24 +26,38 @@ Dex and chr is op
 
 # Bugs
 When Dale and Kyran used mend, it either restored a range of -1 to 4, or always restored 0 health
+
 Kyran keeps crashing the game - ask Josh for more specifics
 
 # Rooms
 Make boss room smaller
+
 Make fire direct you to where you need to go
+
 3-2 move enemy
+
 4_4 enemy too close
+
 4_5 hard to find bosses, couldn't find Cerberus
+
 Map 5-2/3 delete cheat path
 
+
 # Items
+## Item names
 Dragons bane cool compared to 'bow'. Bow should sound cooler
+
 Better names for ranged weapons
 
+## Armour
 Ranger play style, but wearing full steel armour
+
 Ranger shouldn't have steel armour
 
+## Swords
+
 Dragon's bane useless
+
 Make swords slightly more powerful (+1/2)
 
 # Other
@@ -62,18 +76,26 @@ Skip a turn; as a ranger, want them to move into line of sight
 Change message at the end. Pretty insulting being told that you're weak and not every monster is killed. Would be difficult to go back and kill every monster when there are 25 levels
 
 # Bigger issues/ideas
-
+## Blocking doors
 Blocking doors e.g. for shortcut;
+
 Have something that blocks passages until smt happens (e.g. a getting a key or killing an enemy)
 
+## Spells
 More powerful spells for wizard
+
 Not spell book thing
+
 Different spells, e.g. traps for ranger, battlecry for fighter
 
+## Unique items
 Add special effects
 
 Unique items do smt specific to get
+
 Unique items; received from side quests (kill some powerful guy, get a powerful weapon or spell)
 
+## Health regen
 Have a sleep option (could regain health)
+
 Have a one-off regain health every five levels
