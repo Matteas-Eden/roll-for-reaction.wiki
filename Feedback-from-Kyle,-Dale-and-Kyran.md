@@ -4,19 +4,23 @@ Xp should be with level up
 Health should be with defence
 
 # Tutorial
-Will need what each ability does
-What each control is
-Mention selling items in shop
+Will need 
+- What each ability does
+- What each control is
+- Mention selling items in shop
 
 # Likes
 Enjoy the character coloring
 Kyle was really into the game. He got told to pause it, then complained about just getting to level 10.
+Kyle was also very thorough and explored everywhere - didn't really miss anything
 
 # Play styles
-Kyran was even 
-Dale went for strength
-Kyle went for charisma (and then dex)
-Dale and Kyran die repeatedly (not helped by mend bug)
+- Kyran was even 
+- Dale went for strength
+- Kyle went for charisma (and then dex)
+
+Dale and Kyran die repeatedly (not helped by mend bug), even when trying different play styes
+
 Dex and chr is op
 
 
