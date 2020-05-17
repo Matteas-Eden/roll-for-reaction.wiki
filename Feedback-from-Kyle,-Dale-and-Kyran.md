@@ -3,8 +3,6 @@ Bars are in the wrong order.
 Xp should be with level up
 Health should be with defence
 
-Swap level and defense text
-
 # Tutorial
 Will need 
 - What each ability does
