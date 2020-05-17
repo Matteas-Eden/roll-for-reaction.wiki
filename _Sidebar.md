@@ -14,6 +14,7 @@
     - [[30th April|30-04-2020]]
     - [[7th May|7-05-2020]]
     - [[13th May|13-05-2020]]
+    - [[17th May|17-05-2020]]
 - [[Shop|Shop]]
 - [[Player Guide|Player-Guide]]
     - [[Races|Races]]
