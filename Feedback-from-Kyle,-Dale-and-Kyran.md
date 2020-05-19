@@ -34,7 +34,7 @@ Make boss room smaller
 
 Make fire direct you to where you need to go
 
-3-2 move enemy
+4-2 move enemy
 
 4_4 enemy too close
 
