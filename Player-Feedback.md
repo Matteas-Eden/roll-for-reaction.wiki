@@ -24,3 +24,19 @@ Tried Roll For Reaction, here's a general stream of thoughts:
 * Monsters can't even hit 30 defence
 * Went to a new floor, movement was limited by an enemy but I couldn't see them before I moved in a certain direction
 * Site crashed
+
+### Person 3
+looks cool, I am a fan of roguelikes! some quick thoughts:
+- nice music and funny text
+- lighting was lit
+- dungeons were a good length, not too long, though the whole campaign felt really long (maybe I'm just salty that like 20 levels in the page started reloading/dying and I didn't see the end)
+- not sure what the point of the different classes and races are, could be  more clear
+- movement could be a tiny bit faster
+- didn't notice the spellbook for a while 
+- a qol feature I'm used to in other games is autoattack, trying to move to a space occupied by an enemy attacks it
+- when I died the first time I wasn't sure what killed me
+- when I pressed space after getting a chest loot popup I could see the animation on top of the popup
+- when the inventory is open, both buttons say close, not sure if that's intended
+- sometimes you get two enemies on top of each other, not sure if intended
+- it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
+- adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
