@@ -21,8 +21,8 @@
     - [[Ability Scores|Ability-Scores]]
     - [[Enemies|Enemies]]
     - [[Items|Items]]
-<!--    - [[Classes|Classes]]
-   - [[Spells|Spells]]
+    - [[Classes|Classes]]
+    - [[Spells|Spells]]
 - [[Tutorial|Tutorial]]
     - [[Creating a Character|Creating-a-Character]]
-    - [[Combat|Combat]] -->
+    - [[Combat|Combat]]
