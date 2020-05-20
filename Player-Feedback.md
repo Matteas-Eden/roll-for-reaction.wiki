@@ -64,7 +64,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Level 29, 1629/2246 at final floor, missed 4 enemies
 - A mage build with max dex can still just spam attacks and win  
 
-### Player 5
+### Person 5
 - Why is the boomerang at the knee?
 - Little laggy, slow to respond, primarily movement
 - Looks like a lot of thought went into this
@@ -72,3 +72,21 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Stairs logic reminds me of Pokémon Mystery Dungeon
 - What does value do?
 - Not too bad actually
+- Balancing issues
+- With all the stats, it's not very intuitive how much I should put into each when I level up
+- Get rid of the lag, main issue with the game
+
+### Person 6
+- Clunky and unorthodox controls
+- Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
+- Two-input movement was present throughout the entire game, not just when enemies are around
+- Not a big fan of the two-input movement, suggests two alternatives:
+    - Two separate controls (e.g. WASD for movement, arrow keys for facing)
+    - Toggle key for facing/movement
+- Sometimes the enemy moves, then teleport back to previous square and shoot a projectile
+- Weapon balance is pretty bad, rusty sword is most OP
+- Few graphical glitches with moving too fast (enemy head stays in one square, rest of body moves, red orcs)
+- Placement of instructions is weird
+- Melee enemies can attack from two squares away when moving fast
+- Better starting items for player classes
+- No real way for a ranger to escape when surrounded by enemies
