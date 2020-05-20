@@ -46,7 +46,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Would like a popup indicating when a new spell is unlocked 
 - Mage fireball does way more damage than any warrior attack early on
 - Playing wizard with max dexterity is too broken
-- Other spells like ice shard and poison dart and unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
+- Other spells like ice shard and poison dart are unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
 - Casting frighten on an enemy turned it invisible (Pic 1)
 - Map 2-5, shop should be closer
 - Lich too strong 
