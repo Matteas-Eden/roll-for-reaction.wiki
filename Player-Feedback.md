@@ -1,6 +1,6 @@
 ### Person 1
 Tried Roll For Reaction, here's a general stream of thoughts:
- [ ] all the menus have a 'x' to close but the spellbook doesn't
+ - [ ] all the menus have a 'x' to close but the spellbook doesn't
  [ ] I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
  [ ] I'm pressing space to attack, let me press it to close menus as well instead of enter
  [ ] why so small  [ ] fill the window
