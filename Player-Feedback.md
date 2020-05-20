@@ -1,92 +1,92 @@
 ### Person 1
 Tried Roll For Reaction, here's a general stream of thoughts:
-* all the menus have a 'x' to close but the spellbook doesn't
-* I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
-* I'm pressing space to attack, let me press it to close menus as well instead of enter
-* why so small - fill the window
-* i finally got to a shop and the slingshot wasnt an upgrade from boomerang :(
-* boomerang animation looks like 2 squares but goes 3?
-* when the background texture changes to be weird grey squiggles it doesn't look very good. I don't know what this is meant to be. I liked the vines on some of the old tiles.
-* Another shop, another lack of upgrades :(
-* https://i.gyazo.com/696c4a32f90a3f23838853c849991c2c.png shouldn't these face the other way?
-* 3rd? shop, still no upgrade but now the things on the final page are spread out?
-* the levels are blue now but I haven't seen anything I want to buy - should I be buying all the defensive stuff? I haven't even gotten hit yet so that isn't useful either
-* I have 4 leather gloves now... are there other drops? maybe randomise drops without replacement at start instead of randomising as go?
-* I opened the journal and apparently dexterity means I just never get hit (i did set it to 20 since ranger...)
-* is there any reason I shouldn't just pick iron instead of leather?
-* I finally took damage, it turns out spamming heal is so much better than a health potion?
-* I can walk back and forth to get mana back, should i ever bother with pots?
+ [ ] all the menus have a 'x' to close but the spellbook doesn't
+ [ ] I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
+ [ ] I'm pressing space to attack, let me press it to close menus as well instead of enter
+ [ ] why so small  [ ] fill the window
+ [ ] i finally got to a shop and the slingshot wasnt an upgrade from boomerang :(
+ [ ] boomerang animation looks like 2 squares but goes 3?
+ [ ] when the background texture changes to be weird grey squiggles it doesn't look very good. I don't know what this is meant to be. I liked the vines on some of the old tiles.
+ [ ] Another shop, another lack of upgrades :(
+ [ ] https://i.gyazo.com/696c4a32f90a3f23838853c849991c2c.png shouldn't these face the other way?
+ [ ] 3rd? shop, still no upgrade but now the things on the final page are spread out?
+ [ ] the levels are blue now but I haven't seen anything I want to buy  [ ] should I be buying all the defensive stuff? I haven't even gotten hit yet so that isn't useful either
+ [ ] I have 4 leather gloves now... are there other drops? maybe randomise drops without replacement at start instead of randomising as go?
+ [ ] I opened the journal and apparently dexterity means I just never get hit (i did set it to 20 since ranger...)
+ [ ] is there any reason I shouldn't just pick iron instead of leather?
+ [ ] I finally took damage, it turns out spamming heal is so much better than a health potion?
+ [ ] I can walk back and forth to get mana back, should i ever bother with pots?
 
 ### Person 2
-* On the inventory screen, is the hand on the left missing?
-* When I cast mend, it shows the melee attack animation, but there's no attack
-* When I spam space, the enemy doesn't attack me back, there's no animation and I take 0 damage
-* Monsters can't even hit 30 defence
-* Went to a new floor, movement was limited by an enemy but I couldn't see them before I moved in a certain direction
-* Site crashed
+ [ ] On the inventory screen, is the hand on the left missing?
+ [ ] When I cast mend, it shows the melee attack animation, but there's no attack
+ [ ] When I spam space, the enemy doesn't attack me back, there's no animation and I take 0 damage
+ [ ] Monsters can't even hit 30 defence
+ [ ] Went to a new floor, movement was limited by an enemy but I couldn't see them before I moved in a certain direction
+ [ ] Site crashed
 
 ### Person 3
 looks cool, I am a fan of roguelikes! some quick thoughts:
-- nice music and funny text
-- lighting was lit
-- dungeons were a good length, not too long, though the whole campaign felt really long (maybe I'm just salty that like 20 levels in the page started reloading/dying and I didn't see the end)
-- not sure what the point of the different classes and races are, could be  more clear
-- movement could be a tiny bit faster
-- didn't notice the spellbook for a while 
-- a qol feature I'm used to in other games is autoattack, trying to move to a space occupied by an enemy attacks it
-- when I died the first time I wasn't sure what killed me
-- when I pressed space after getting a chest loot popup I could see the animation on top of the popup
-- when the inventory is open, both buttons say close, not sure if that's intended
-- sometimes you get two enemies on top of each other, not sure if intended
-- it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
-- adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
+ [ ] nice music and funny text
+ [ ] lighting was lit
+ [ ] dungeons were a good length, not too long, though the whole campaign felt really long (maybe I'm just salty that like 20 levels in the page started reloading/dying and I didn't see the end)
+ [ ] not sure what the point of the different classes and races are, could be  more clear
+ [ ] movement could be a tiny bit faster
+ [ ] didn't notice the spellbook for a while 
+ [ ] a qol feature I'm used to in other games is autoattack, trying to move to a space occupied by an enemy attacks it
+ [ ] when I died the first time I wasn't sure what killed me
+ [ ] when I pressed space after getting a chest loot popup I could see the animation on top of the popup
+ [ ] when the inventory is open, both buttons say close, not sure if that's intended
+ [ ] sometimes you get two enemies on top of each other, not sure if intended
+ [ ] it was too easy even as a fighter to just spam the healing spell at all times  [ ] potions didn't feel needed
+ [ ] adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
-### Person 4 - KN
-- Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
-- Would like a popup indicating when a new spell is unlocked 
-- Mage fireball does way more damage than any warrior attack early on
-- Playing wizard with max dexterity is too broken
-- Other spells like ice shard and poison dart are unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
-- Casting frighten on an enemy turned it invisible (Pic 1)
-- Map 2-5, shop should be closer
-- Lich too strong 
-- Was hit by the lich when it was frighten (KN - might be last turn it was in effect but lich was still invisible) 
-- Range attacks seem to curve one tile instead of straight line (Bug found already) 
-- Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
-- Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
-- Plantera throws a stone? attacks doesn't match up 
-- Says thanks Kim for the maze (sarcastically)
-- Sprite overlap of medusa and wall tile, looks like its flipped, spear on left side (Pic 2)
-- Mighty health potion isn't red like a potion
-- Frighten lich and spam meteor to kill, usually u can't cc stall bosses 
-- Shop on 5-2 is badly placed, entering shop means u have to reenter stairs (Pic 3)
-- Some item text overlaps outside of the notice box (snackbox), either increase size of box or shorten text
-- Level 29, 1629/2246 at final floor, missed 4 enemies
-- A mage build with max dex can still just spam attacks and win  
+### Person 4  [ ] KN
+ [ ] Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
+ [ ] Would like a popup indicating when a new spell is unlocked 
+ [ ] Mage fireball does way more damage than any warrior attack early on
+ [ ] Playing wizard with max dexterity is too broken
+ [ ] Other spells like ice shard and poison dart are unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
+ [ ] Casting frighten on an enemy turned it invisible (Pic 1)
+ [ ] Map 2-5, shop should be closer
+ [ ] Lich too strong 
+ [ ] Was hit by the lich when it was frighten (KN  [ ] might be last turn it was in effect but lich was still invisible) 
+ [ ] Range attacks seem to curve one tile instead of straight line (Bug found already) 
+ [ ] Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
+ [ ] Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
+ [ ] Plantera throws a stone? attacks doesn't match up 
+ [ ] Says thanks Kim for the maze (sarcastically)
+ [ ] Sprite overlap of medusa and wall tile, looks like its flipped, spear on left side (Pic 2)
+ [ ] Mighty health potion isn't red like a potion
+ [ ] Frighten lich and spam meteor to kill, usually u can't cc stall bosses 
+ [ ] Shop on 5-2 is badly placed, entering shop means u have to reenter stairs (Pic 3)
+ [ ] Some item text overlaps outside of the notice box (snackbox), either increase size of box or shorten text
+ [ ] Level 29, 1629/2246 at final floor, missed 4 enemies
+ [ ] A mage build with max dex can still just spam attacks and win  
 
 ### Person 5
-- Why is the boomerang at the knee?
-- Little laggy, slow to respond, primarily movement
-- Looks like a lot of thought went into this
-- Reminds me of Tales of Fantasia, with just a quest being given and needing to figure out everything else
-- Stairs logic reminds me of Pokémon Mystery Dungeon
-- What does value do?
-- Not too bad actually
-- Balancing issues
-- With all the stats, it's not very intuitive how much I should put into each when I level up
-- Get rid of the lag, main issue with the game
+ [ ] Why is the boomerang at the knee?
+ [ ] Little laggy, slow to respond, primarily movement
+ [ ] Looks like a lot of thought went into this
+ [ ] Reminds me of Tales of Fantasia, with just a quest being given and needing to figure out everything else
+ [ ] Stairs logic reminds me of Pokémon Mystery Dungeon
+ [ ] What does value do?
+ [ ] Not too bad actually
+ [ ] Balancing issues
+ [ ] With all the stats, it's not very intuitive how much I should put into each when I level up
+ [ ] Get rid of the lag, main issue with the game
 
 ### Person 6
-- Clunky and unorthodox controls
-- Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
-- Two-input movement was present throughout the entire game, not just when enemies are around
-- Not a big fan of the two-input movement, suggests two alternatives:
-    - Two separate controls (e.g. WASD for movement, arrow keys for facing)
-    - Toggle key for facing/movement
-- Sometimes the enemy moves, then teleport back to previous square and shoot a projectile
-- Weapon balance is pretty bad, rusty sword is most OP
-- Few graphical glitches with moving too fast (enemy head stays in one square, rest of body moves, red orcs)
-- Placement of instructions is weird
-- Melee enemies can attack from two squares away when moving fast
-- Better starting items for player classes
-- No real way for a ranger to escape when surrounded by enemies
+ [ ] Clunky and unorthodox controls
+ [ ] Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
+ [ ] Two-input movement was present throughout the entire game, not just when enemies are around
+ [ ] Not a big fan of the two-input movement, suggests two alternatives:
+     [ ] Two separate controls (e.g. WASD for movement, arrow keys for facing)
+     [ ] Toggle key for facing/movement
+ [ ] Sometimes the enemy moves, then teleport back to previous square and shoot a projectile
+ [ ] Weapon balance is pretty bad, rusty sword is most OP
+ [ ] Few graphical glitches with moving too fast (enemy head stays in one square, rest of body moves, red orcs)
+ [ ] Placement of instructions is weird
+ [ ] Melee enemies can attack from two squares away when moving fast
+ [ ] Better starting items for player classes
+ [ ] No real way for a ranger to escape when surrounded by enemies
