@@ -56,7 +56,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
 - Plantera throws a stone? attacks doesn't match up 
 - Says thanks Kim for the maze (sarcastically)
-- Sprite overlap of medusa and wall tile, looks like its flipped, spear of left side (Pic 2)
+- Sprite overlap of medusa and wall tile, looks like its flipped, spear on left side (Pic 2)
 - Mighty health potion isn't red like a potion
 - Frighten lich and spam meteor to kill, usually u can't cc stall bosses 
 - Shop on 5-2 is badly placed, entering shop means u have to reenter stairs (Pic 3)
