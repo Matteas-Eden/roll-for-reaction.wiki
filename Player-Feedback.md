@@ -42,7 +42,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
 ### Person 4 - KN
-- Dexterity = defends, not dodge?, confused on terminology, general term used across games vs in game
+- Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
 - Would like a popup indicating when a new spell is unlocked 
 - Mage fireball does way more damage than any warrior attack early on
 - Playing wizard with max dexterity is too broken
