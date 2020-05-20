@@ -51,7 +51,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Map 2-5, shop should be closer
 - Lich too strong 
 - Was hit by the lich when it was frighten (KN - might be last turn it was in effect but lich was still invisible) 
-- Range attacks seem to curve one tile instead of straight line (Big found already) 
+- Range attacks seem to curve one tile instead of straight line (Bug found already) 
 - Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
 - Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
 - Plantera throws a stone? attacks doesn't match up 
