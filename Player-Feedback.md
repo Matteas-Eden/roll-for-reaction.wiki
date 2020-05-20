@@ -63,3 +63,12 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - Some item text overlaps outside of the notice box (snackbox), either increase size of box or shorten text
 - Level 29, 1629/2246 at final floor, missed 4 enemies
 - A mage build with max dex can still just spam attacks and win  
+
+### Player 5
+- Why is the boomerang at the knee?
+- Little laggy, slow to respond, primarily movement
+- Looks like a lot of thought went into this
+- Reminds me of Tales of Fantasia, with just a quest being given and needing to figure out everything else
+- Stairs logic reminds me of Pokémon Mystery Dungeon
+- What does value do?
+- Not too bad actually
