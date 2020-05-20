@@ -3,7 +3,7 @@ Tried Roll For Reaction, here's a general stream of thoughts:
 - [ ] all the menus have a 'x' to close but the spellbook doesn't
 - [ ] I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
 - [ ] I'm pressing space to attack, let me press it to close menus as well instead of enter
-- [ ] why so small - [ ] fill the window
+- [ ] why so small - fill the window
 - [ ] i finally got to a shop and the slingshot wasnt an upgrade from boomerang :(
 - [ ] boomerang animation looks like 2 squares but goes 3?
 - [ ] when the background texture changes to be weird grey squiggles it doesn't look very good. I don't know what this is meant to be. I liked the vines on some of the old tiles.
@@ -38,10 +38,10 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] when I pressed space after getting a chest loot popup I could see the animation on top of the popup
 - [ ] when the inventory is open, both buttons say close, not sure if that's intended
 - [ ] sometimes you get two enemies on top of each other, not sure if intended
-- [ ] it was too easy even as a fighter to just spam the healing spell at all times - [ ] potions didn't feel needed
+- [ ] it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
 - [ ] adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
-### Person 4 - [ ] KN
+### Person 4 - KN
 - [ ] Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
 - [ ] Would like a popup indicating when a new spell is unlocked 
 - [ ] Mage fireball does way more damage than any warrior attack early on
@@ -50,7 +50,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Casting frighten on an enemy turned it invisible (Pic 1)
 - [ ] Map 2-5, shop should be closer
 - [ ] Lich too strong 
-- [ ] Was hit by the lich when it was frighten (KN - [ ] might be last turn it was in effect but lich was still invisible) 
+- [ ] Was hit by the lich when it was frighten (KN - might be last turn it was in effect but lich was still invisible) 
 - [ ] Range attacks seem to curve one tile instead of straight line (Bug found already) 
 - [ ] Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
 - [ ] Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
