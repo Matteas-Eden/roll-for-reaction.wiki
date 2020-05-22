@@ -90,3 +90,11 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Melee enemies can attack from two squares away when moving fast
 - [ ] Better starting items for player classes
 - [ ] No real way for a ranger to escape when surrounded by enemies
+
+### Person 7
+- [ ] Would be cool if you could skip a turn
+- [ ] Would be nice to click to attack instead of double click, was a bit confusing at first
+- [ ] Bug with browser focus and spacebar
+- [ ] Bit annoying to change direction
+- [ ] Would be cool if there was a separate animation for casting spells because it looks like you're attacking as well
+- [ ] Difficulty was a little hard to being with but after I survived the first few enemies it got easier (strength/constitution build)
