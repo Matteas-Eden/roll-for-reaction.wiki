@@ -98,3 +98,19 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Bit annoying to change direction
 - [ ] Would be cool if there was a separate animation for casting spells because it looks like you're attacking as well
 - [ ] Difficulty was a little hard to being with but after I survived the first few enemies it got easier (strength/constitution build)
+
+### Person 8
+- [ ] Add pics of 4/8 sided dice in tutorial
+- [ ] move ability page before combat page (as combat page references things not learnt yet)
+- [ ] On the ability page, note three letter acronym next to/before each name
+- [ ] On the hotkey menu, for H, put help/tutorial
+- [ ] Hover things are useful
+- [ ] Didn't know how to open the chest
+- [ ] Would like a visual dice rolling/spinning when attacking
+- [ ] Option of pressing 'roll' might be nice
+- [ ] When both inventory and journal open, hard to tell which button toggles which
+- [ ] Space clicks previous button bug
+- [ ] Why is level blue? Should be purple
+- [ ] Gained hp and Mana (not health and Mana)
+- [ ] Mum got the space appearing above chest dialog bug
+
