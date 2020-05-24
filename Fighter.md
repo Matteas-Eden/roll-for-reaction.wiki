@@ -2,11 +2,12 @@
 Fighters like to hit stuff. And flex, I guess.
 
 ## Starting Items
-- Shortsword (1d8)
+- Rusty Sword
+- Leather Boots
 
-## Special Abilities
+<!-- ## Special Abilities
 ### Level 1
 ### Level 5
 ### Level 10
 ### Level 15
-### Level 20
+### Level 20 -->
