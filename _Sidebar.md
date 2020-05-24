@@ -1,6 +1,5 @@
 # Contents
 - [[Home|Home]]
-- [[Contributions|Contributions]]
 - [[Tutorial|Tutorial]]
 - [[Player Guide|Player-Guide]]
     - [[Ability Scores|Ability-Scores]]
@@ -10,4 +9,6 @@
     - [[Items|Items]]
     - [[Shop|Shop]]
     - [[Spells|Spells]]
+- [[Player Feedback|Player-Feedback]]
+- [[Contributions|Contributions]]
 - [[Meetings|Meetings]]
