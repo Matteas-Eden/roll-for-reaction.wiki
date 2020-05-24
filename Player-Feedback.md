@@ -78,28 +78,27 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
 - [ ] adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
-### Person 7 - KN
-- [ ] Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
-- [ ] Would like a popup indicating when a new spell is unlocked 
-- [ ] Mage fireball does way more damage than any warrior attack early on
-- [ ] Playing wizard with max dexterity is too broken
-- [ ] Other spells like ice shard and poison dart are unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
-- [ ] Casting frighten on an enemy turned it invisible (Pic 1)
-- [ ] Map 2-5, shop should be closer
-- [ ] Lich too strong 
-- [ ] Was hit by the lich when it was frighten (KN - might be last turn it was in effect but lich was still invisible) 
-- [ ] Range attacks seem to curve one tile instead of straight line (Bug found already) 
-- [ ] Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
-- [ ] Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
-- [ ] Plantera throws a stone? attacks doesn't match up 
-- [ ] Says thanks Kim for the maze (sarcastically)
-- [ ] Sprite overlap of medusa and wall tile, looks like its flipped, spear on left side (Pic 2)
-- [ ] Mighty health potion isn't red like a potion
-- [ ] Frighten lich and spam meteor to kill, usually u can't cc stall bosses 
-- [ ] Shop on 5-2 is badly placed, entering shop means u have to reenter stairs (Pic 3)
+### Person 7 - Raphael - 22/05/2020
+- Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
+- [x] Would like a popup indicating when a new spell is unlocked 
+- [x] Mage fireball does way more damage than any warrior attack early on
+- [x] Playing wizard with max dexterity is too broken
+- [x] Other spells like ice shard and poison dart are unbalanced compared to fireball available early on, either swap them around or decrease damage of fireball
+- [x] Casting frighten on an enemy turned it invisible
+- [x] Map 2-5, shop should be closer
+- [x] Lich too strong 
+- [x] Was hit by the lich when it was frighten (Might be last turn it was in effect but lich was still invisible) 
+- [x] Range attacks seem to curve one tile instead of straight line (Bug found already) 
+- [x] Told them about tiers, suggests either increase monster exp or set a new tier when reaching a new floor x-1 (with respect to some balancing of course)
+- Killed cerberus in 4-5 meteors, is this balanced enough for a boss? nearly died as mage tho  
+- [x] Plantera throws a stone? attacks doesn't match up 
+- [x] Sprite overlap of medusa and wall tile, looks like its flipped, spear on left side
+- [x] Mighty health potion isn't red like a potion
+- [x] Frighten lich and spam meteor to kill, usually u can't cc stall bosses 
+- [x] Shop on 5-2 is badly placed, entering shop means u have to reenter stairs
 - [ ] Some item text overlaps outside of the notice box (snackbox), either increase size of box or shorten text
-- [ ] Level 29, 1629/2246 at final floor, missed 4 enemies
-- [ ] A mage build with max dex can still just spam attacks and win  
+- Level 29, 1629/2246 at final floor, missed 4 enemies
+- A mage build with max dex can still just spam attacks and win  
 
 ### Person 8
 - [ ] Why is the boomerang at the knee?
