@@ -1,4 +1,4 @@
-Every character has access to wide range of varied spells. Different spells unlock at different levels, and all of a player's spells can be viewed in the spellbook. The spellbook can be opened and closed via the on-screen button or by pressing the `b` key.
+Every character has access to wide range of varied spells. Different spells unlock at different levels, and all of a player's spells can be viewed in the spellbook. The spellbook can be opened and closed via the on-screen button or by pressing the `B` key.
 
 All spells are catalogued in the [[Spell List|Spell-List]].
 
