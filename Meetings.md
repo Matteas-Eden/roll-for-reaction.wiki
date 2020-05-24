@@ -1,7 +1,8 @@
 As part of the university course this project was created for, it was a requirement to record meeting minutes and subsequently post them on this wiki. The point of this page is exactly that - to host meeting minutes.
 
-Meetings were held a minimum of once weekly. A single hour of time was allocated for the meetings to take place, but on occasion they exceeded that allocation.
+Meetings were held a minimum of once weekly. The duration of these meetings range from a single hour to several hours, and meetings were held more frequently closer to the implementation deadline of the project.
 
+### Meetings
 - [[4th March|04-03-2020]]
 - [[11th March|11-03-2020]]
 - [[18th March|18-03-2020]]
