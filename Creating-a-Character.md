@@ -13,7 +13,7 @@ There are several races that a character may be of, with each race gaining certa
 ### Ability Scores
 Each entity in the world has an assortment of statistics, known as **Ability Scores**. These control various aspects of that entity, including how much health it has, how fast it can react to combat and how proficient it is at certain actions. A full breakdown of these can be found in [[Ability Scores|Ability-Scores]].
 
-## Choosing your character
+<!-- ## Choosing your character
 Before you can begin your quest in *Roll for Reaction*, you must decide on your character. Upon starting a new game, you will be presented with three options: using a preset character, randomly generating your character or customising one yourself.
 
 ### Using a Character Preset
@@ -26,4 +26,4 @@ Entrust your future to a random number generator, and let fate decide your chara
 
 ### Using a Custom Character
 
-Create your own character, your way, from scratch. Decide their name, their class, their race and their ability score.
+Create your own character, your way, from scratch. Decide their name, their class, their race and their ability score. -->
