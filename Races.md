@@ -2,21 +2,21 @@ Any character a player creates will need to have a race. Different races provide
 
 In *Roll for Reaction*, a player can select from the following races:
 
-## Human
+### Human
 Starts the game with *Leather Boots*.
 
 Stat Bonuses:
 * +2 to Strength
 * +2 to Intelligence
 
-## Elf
+### Elf
 Starts the game with *Leather Gloves*.
 
 Stat Bonuses:
 * +2 to Dexterity
 * +2 to Charisma
 
-## Dwarf
+### Dwarf
 Starts the game with 30 gold.
 
 Stat Bonuses:
