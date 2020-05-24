@@ -84,21 +84,21 @@
 
 ## Robes
 ### Black Robes
-*Bonus Mana:* 1 <br />
+*Bonus Mana:* 10 <br />
 *Price:* 25 Gold <br />
 
 ### Brown Robes
-*Bonus Mana:* 3 <br />
-*Price:* 35 Gold <br />
+*Bonus Mana:* 30 <br />
+*Price:* 50 Gold <br />
 
 ### Red Robes
-*Bonus Mana:* 5 <br />
-*Price:* 45 Gold <br />
+*Bonus Mana:* 50 <br />
+*Price:* 75 Gold <br />
 
 ### Teal Robes
-*Bonus Mana:* 7 <br />
-*Price:* 55 Gold <br />
+*Bonus Mana:* 70 <br />
+*Price:* 100 Gold <br />
 
 ### Skull Robes
-*Bonus Mana:* 9 <br />
-*Price:* 65 Gold <br />
+*Bonus Mana:* 90 <br />
+*Price:* 125 Gold <br />
