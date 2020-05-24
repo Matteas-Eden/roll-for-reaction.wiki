@@ -1,12 +1,12 @@
 # Contents
 - [[Home|Home]]
 - [[Contributions|Contributions]]
+- [[Tutorial|Tutorial]]
 - [[Player Guide|Player-Guide]]
     - [[Ability Scores|Ability-Scores]]
     - [[Races|Races]]
     - [[Classes|Classes]]
     - [[Enemies|Enemies]]
-    - [[Combat|Combat]]
     - [[Items|Items]]
     - [[Shop|Shop]]
     - [[Spells|Spells]]
