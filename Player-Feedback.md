@@ -102,16 +102,17 @@
 ### Person 8 - Anonymous - 20/05/2020
 - [ ] Why is the boomerang at the knee?
 - [ ] Little laggy, slow to respond, primarily movement
-- [ ] Looks like a lot of thought went into this
-- [ ] Reminds me of Tales of Fantasia, with just a quest being given and needing to figure out everything else
-- [ ] Stairs logic reminds me of Pokémon Mystery Dungeon
-- [ ] What does value do?
-- [ ] Not too bad actually
-- [ ] Balancing issues
-- [ ] With all the stats, it's not very intuitive how much I should put into each when I level up
+- Looks like a lot of thought went into this
+- Reminds me of Tales of Fantasia, with just a quest being given and needing to figure out everything else
+- Stairs logic reminds me of Pokémon Mystery Dungeon
+- [x] What does value do?
+- Not too bad actually
+- [x] Balancing issues
+- [x] With all the stats, it's not very intuitive how much I should put into each when I level up
 - [ ] Get rid of the lag, main issue with the game
 
 ### Person 9 - Anonymous - 20/05/2020
+(We consider most of these non-issues)
 - [ ] Clunky and unorthodox controls
 - [ ] Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
 - [ ] Two-input movement was present throughout the entire game, not just when enemies are around
@@ -127,25 +128,25 @@
 - [ ] No real way for a ranger to escape when surrounded by enemies
 
 ### Person 10 - Anonymous - 22/05/2020
-- [ ] Would be cool if you could skip a turn
+- [x] Would be cool if you could skip a turn
 - [ ] Would be nice to click to attack instead of double click, was a bit confusing at first
 - [ ] Bug with browser focus and spacebar
 - [ ] Bit annoying to change direction
 - [ ] Would be cool if there was a separate animation for casting spells because it looks like you're attacking as well
-- [ ] Difficulty was a little hard to being with but after I survived the first few enemies it got easier (strength/constitution build)
+- Difficulty was a little hard to being with but after I survived the first few enemies it got easier (strength/constitution build)
 
 ### Person 11 - Meann - 22/05/2020
-- [ ] Add pics of 4/8 sided dice in tutorial
-- [ ] move ability page before combat page (as combat page references things not learnt yet)
-- [ ] On the ability page, note three letter acronym next to/before each name
-- [ ] On the hotkey menu, for H, put help/tutorial
-- [ ] Hover things are useful
+- [x] Add pics of 4/8 sided dice in tutorial
+- [x] move ability page before combat page (as combat page references things not learnt yet)
+- [x] On the ability page, note three letter acronym next to/before each name
+- [x] On the hotkey menu, for H, put help/tutorial
+- Hover things are useful
 - [ ] Didn't know how to open the chest
 - [ ] Would like a visual dice rolling/spinning when attacking
 - [ ] Option of pressing 'roll' might be nice
-- [ ] When both inventory and journal open, hard to tell which button toggles which
+- [x] When both inventory and journal open, hard to tell which button toggles which
 - [ ] Space clicks previous button bug
-- [ ] Why is level blue? Should be purple
-- [ ] Gained hp and Mana (not health and Mana)
-- [ ] Meann got the space appearing above chest dialog bug
+- [x] Why is level blue? Should be purple
+- [x] Gained hp and Mana (not health and Mana)
+- [ ] got the space appearing above chest dialog bug
 
