@@ -28,14 +28,14 @@
 - [ ] Add Unique items/special effects for classes/races.  Need to do a side quest to get them e.g. kill some powerful guy, get a powerful weapon or spell
 - [ ] Have a sleep option to regain health or have a one-off regain health every five levels
 
-### Person 2&3 - Dale and Kyran - 16/05/2020
+### Person 2 & 3 - Dale and Kyran - 16/05/2020
 - Kyran went for an even playstyle, Dale went for strength
 - Likes the character coloring
 - [x] When Dale and Kyran used mend, it either restored a range of -1 to 4, or always restored 0 health
 - Dale and Kyran die repeatedly (not helped by mend bug), even when trying different play styes
 - Kyran keeps crashing the game, but doesn't happen on deploy
 
-### Person 4
+### Person 4 - Anonymous - 19/05/2020
 - [x] all the menus have a 'x' to close but the spellbook doesn't
 - [ ] I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
 - [ ] I'm pressing space to attack, let me press it to close menus as well instead of enter
@@ -53,7 +53,7 @@
 - [x] I finally took damage, it turns out spamming heal is so much better than a health potion?
 - [x] I can walk back and forth to get mana back, should i ever bother with pots?
 
-### Person 5
+### Person 5 - Anonymous - 19/05/2020
 - [ ] On the inventory screen, is the hand on the left missing?
 - [ ] When I cast mend, it shows the melee attack animation, but there's no attack
 - [ ] When I spam space, the enemy doesn't attack me back, there's no animation and I take 0 damage
@@ -61,7 +61,7 @@
 - [x] Went to a new floor, movement was limited by an enemy but I couldn't see them before I moved in a certain direction
 - [ ] Site crashed
 
-### Person 6
+### Person 6 - Anonymous - 19/05/2020
 - looks cool, I am a fan of roguelikes!
 - nice music and funny text
 - lighting was lit
@@ -77,7 +77,7 @@
 - [x] it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
 - [ ] adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
-### Person 7 - Raphael - 22/05/2020
+### Person 7 - Raphael - 20/05/2020
 - Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
 - [x] Would like a popup indicating when a new spell is unlocked 
 - [x] Mage fireball does way more damage than any warrior attack early on
@@ -99,7 +99,7 @@
 - Level 29, 1629/2246 at final floor, missed 4 enemies
 - A mage build with max dex can still just spam attacks and win  
 
-### Person 8
+### Person 8 - Anonymous - 20/05/2020
 - [ ] Why is the boomerang at the knee?
 - [ ] Little laggy, slow to respond, primarily movement
 - [ ] Looks like a lot of thought went into this
@@ -111,7 +111,7 @@
 - [ ] With all the stats, it's not very intuitive how much I should put into each when I level up
 - [ ] Get rid of the lag, main issue with the game
 
-### Person 9
+### Person 9 - Anonymous - 20/05/2020
 - [ ] Clunky and unorthodox controls
 - [ ] Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
 - [ ] Two-input movement was present throughout the entire game, not just when enemies are around
@@ -126,7 +126,7 @@
 - [ ] Better starting items for player classes
 - [ ] No real way for a ranger to escape when surrounded by enemies
 
-### Person 10
+### Person 10 - Anonymous - 22/05/2020
 - [ ] Would be cool if you could skip a turn
 - [ ] Would be nice to click to attack instead of double click, was a bit confusing at first
 - [ ] Bug with browser focus and spacebar
@@ -147,5 +147,5 @@
 - [ ] Space clicks previous button bug
 - [ ] Why is level blue? Should be purple
 - [ ] Gained hp and Mana (not health and Mana)
-- [ ] Mum got the space appearing above chest dialog bug
+- [ ] Meann got the space appearing above chest dialog bug
 
