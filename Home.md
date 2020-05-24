@@ -5,7 +5,6 @@
 
 What you can find in this wiki:
 - This page with the super-duper triple-awesome really cool logo
+- Player Guide
 - Design Documents
 - Meeting Notes
-<!-- - Player Guide 
-- Tutorial -->
