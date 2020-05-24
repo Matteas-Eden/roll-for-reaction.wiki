@@ -17,6 +17,16 @@
 - [x] Dragons bane cool compared to 'bow'. Bow should sound cooler; Better names for ranged weapons
 - [ ] Ranger play style, but wearing full steel armour.  Ranger shouldn't have steel armour
 - [x] Dragon's bane useless: Make swords slightly more powerful (+1/2)
+- [x] Make it harder
+- [x] Blackorc to black orc
+- [x] Too much gold, nothing to spend it on - will be fixed when you take damage and have to buy potions
+- [x] Only get to level 28 ish (before final boss room; after the end, should be on level 30) Want to get to final tier before final fight
+- [x] Skip a turn; as a ranger, want them to move into line of sight (can use mend to skip a turn)
+- [x] Change message at the end. Pretty insulting being told that you're weak and not every monster is killed. Would be difficult to go back and kill every monster when there are 25 levels
+- [ ] Add blocking doors e.g. for shortcut, have something that blocks passages until smt happens (e.g. a getting a key or killing an enemy)
+- [ ] More powerful spells for wizard and different spells, e.g. traps for ranger, battlecry for fighter
+- [ ] Add Unique items/special effects for classes/races.  Need to do a side quest to get them e.g. kill some powerful guy, get a powerful weapon or spell
+- [ ] Have a sleep option to regain health or have a one-off regain health every five levels
 
 ### Person 2&3 - Dale and Kyran - 16/05/2020
 - Kyran went for an even playstyle, Dale went for strength
@@ -25,50 +35,7 @@
 - Dale and Kyran die repeatedly (not helped by mend bug), even when trying different play styes
 - Kyran keeps crashing the game, but doesn't happen on deploy
 
-
-
-# Other
-
-Make it harder
-
-Blackorc to black orc
-
-Too much gold, nothing to spend it on
-
-Only get to level 28 ish (before final boss room; after the end, should be on level 30)
-Want to get to final tier before final fight
-
-Skip a turn; as a ranger, want them to move into line of sight
-
-Change message at the end. Pretty insulting being told that you're weak and not every monster is killed. Would be difficult to go back and kill every monster when there are 25 levels
-
-# Bigger issues/ideas
-## Blocking doors
-Blocking doors e.g. for shortcut;
-
-Have something that blocks passages until smt happens (e.g. a getting a key or killing an enemy)
-
-## Spells
-More powerful spells for wizard
-
-Not spell book thing
-
-Different spells, e.g. traps for ranger, battlecry for fighter
-
-## Unique items
-Add special effects
-
-Unique items do smt specific to get
-
-Unique items; received from side quests (kill some powerful guy, get a powerful weapon or spell)
-
-## Health regen
-Have a sleep option (could regain health)
-
-Have a one-off regain health every five levels
-
-
-### Person 1
+### Person 4
 Tried Roll For Reaction, here's a general stream of thoughts:
 - [ ] all the menus have a 'x' to close but the spellbook doesn't
 - [ ] I know you want to show off your nice walking animation but I want to walk faster (even spamming the keys doesn't let me walk continuously
@@ -87,7 +54,7 @@ Tried Roll For Reaction, here's a general stream of thoughts:
 - [ ] I finally took damage, it turns out spamming heal is so much better than a health potion?
 - [ ] I can walk back and forth to get mana back, should i ever bother with pots?
 
-### Person 2
+### Person 5
 - [ ] On the inventory screen, is the hand on the left missing?
 - [ ] When I cast mend, it shows the melee attack animation, but there's no attack
 - [ ] When I spam space, the enemy doesn't attack me back, there's no animation and I take 0 damage
@@ -95,7 +62,7 @@ Tried Roll For Reaction, here's a general stream of thoughts:
 - [ ] Went to a new floor, movement was limited by an enemy but I couldn't see them before I moved in a certain direction
 - [ ] Site crashed
 
-### Person 3
+### Person 6
 looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] nice music and funny text
 - [ ] lighting was lit
@@ -111,7 +78,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] it was too easy even as a fighter to just spam the healing spell at all times - potions didn't feel needed
 - [ ] adding different abilities or movement patterns to different enemies would be cool, right now they all feel the same
 
-### Person 4 - KN
+### Person 7 - KN
 - [ ] Dexterity = defends, not dodge?, confused on terminology, general term used across other games vs this game
 - [ ] Would like a popup indicating when a new spell is unlocked 
 - [ ] Mage fireball does way more damage than any warrior attack early on
@@ -134,7 +101,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Level 29, 1629/2246 at final floor, missed 4 enemies
 - [ ] A mage build with max dex can still just spam attacks and win  
 
-### Person 5
+### Person 8
 - [ ] Why is the boomerang at the knee?
 - [ ] Little laggy, slow to respond, primarily movement
 - [ ] Looks like a lot of thought went into this
@@ -146,7 +113,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] With all the stats, it's not very intuitive how much I should put into each when I level up
 - [ ] Get rid of the lag, main issue with the game
 
-### Person 6
+### Person 9
 - [ ] Clunky and unorthodox controls
 - [ ] Spacebar sometimes open up the previous menu that had been open/closed, sometimes repeatedly
 - [ ] Two-input movement was present throughout the entire game, not just when enemies are around
@@ -161,7 +128,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Better starting items for player classes
 - [ ] No real way for a ranger to escape when surrounded by enemies
 
-### Person 7
+### Person 10
 - [ ] Would be cool if you could skip a turn
 - [ ] Would be nice to click to attack instead of double click, was a bit confusing at first
 - [ ] Bug with browser focus and spacebar
@@ -169,7 +136,7 @@ looks cool, I am a fan of roguelikes! some quick thoughts:
 - [ ] Would be cool if there was a separate animation for casting spells because it looks like you're attacking as well
 - [ ] Difficulty was a little hard to being with but after I survived the first few enemies it got easier (strength/constitution build)
 
-### Person 8
+### Person 11 - Meann - 22/05/2020
 - [ ] Add pics of 4/8 sided dice in tutorial
 - [ ] move ability page before combat page (as combat page references things not learnt yet)
 - [ ] On the ability page, note three letter acronym next to/before each name
