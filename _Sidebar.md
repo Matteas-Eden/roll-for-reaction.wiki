@@ -1,6 +1,9 @@
 # Contents
 - [[Home|Home]]
 - [[Tutorial|Tutorial]]
+    - [[Creating a character|Creating-a-character]]
+    - [[Exploring the world|Exploring-the-world]]
+    - [[How Combat Works|How-Combat-Works]]
 - [[Player Guide|Player-Guide]]
     - [[Ability Scores|Ability-Scores]]
     - [[Races|Races]]
